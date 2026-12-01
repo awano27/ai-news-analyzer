@@ -1,0 +1,71 @@
+{
+  "article": {
+    "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+    "published": "2026-12-01 19:25:16+09:00",
+    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will come as something of a relief to those who…",
+    "source": "MIT Technology Review AI",
+    "language": "en",
+    "preliminary_score": 3
+  },
+  "analysis": {
+    "selected_index": 1,
+    "title_ja": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+    "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will come as something of a relief to those who…",
+    "surprise_reasons": [
+      "（自動分析失敗のため、キーワードスコアで選択）"
+    ],
+    "engineer_impact": "N/A",
+    "business_impact": "N/A",
+    "surprise_score": 3,
+    "other_candidates_comparison": "N/A"
+  },
+  "all_candidates": [
+    {
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "published": "2026-12-01 19:25:16+09:00",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.  The news comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, and will come as something of a relief to those who…",
+      "source": "MIT Technology Review AI",
+      "language": "en",
+      "preliminary_score": 3
+    },
+    {
+      "title": "Here’s what you need to know about AI’s potential threat to encryption",
+      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
+      "published": "2026-12-01 01:40:30+09:00",
+      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
+      "source": "MIT Technology Review AI",
+      "language": "en",
+      "preliminary_score": 3
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "published": "2026-11-30 22:47:50+09:00",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 2
+    },
+    {
+      "title": "日立の「HMAX」新製造ナレッジ基盤、構造化データと生成AI融合し工数約50％削減",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/01/news067.html",
+      "published": "2026-12-01 16:00:00+09:00",
+      "summary": "日立製作所はHMAX Industryの新製品「設計製造ナレッジプラットフォーム」を提供開始した。部門ごとに分散したモノづくりの知識を統合オントロジーと生成AIで一元管理し、意思決定を高度化する。日立ハイテクでの実証では、検索時間の月14時間削減などを確認した。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "Cursorが「Grok Build」にリニューアル　「イチから書き直した」ことで高速化",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
+      "published": "2026-12-01 11:24:24+09:00",
+      "summary": "SpaceXSI（旧SpaceXAI）は、AIコーディングツール「Cursor」を「Grok Build」に改称したと発表した。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    }
+  ],
+  "fallback": true
+}
