@@ -1,0 +1,71 @@
+{
+  "article": {
+    "title": "Gemini 4 Argon、早くも「サポート終了」　12月15日以降「Carbon」にリダイレクト",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
+    "published": "2026-12-03 13:01:53+09:00",
+    "summary": "Googleは10月にリリースしたAIモデル「Gemini 4 Argon」のサポートを終了すると発表した。",
+    "source": "ITmedia AI+",
+    "language": "ja",
+    "preliminary_score": 4
+  },
+  "analysis": {
+    "selected_index": 1,
+    "title_ja": "Gemini 4 Argon、早くも「サポート終了」　12月15日以降「Carbon」にリダイレクト",
+    "summary": "Googleは10月にリリースしたAIモデル「Gemini 4 Argon」のサポートを終了すると発表した。",
+    "surprise_reasons": [
+      "（自動分析失敗のため、キーワードスコアで選択）"
+    ],
+    "engineer_impact": "N/A",
+    "business_impact": "N/A",
+    "surprise_score": 4,
+    "other_candidates_comparison": "N/A"
+  },
+  "all_candidates": [
+    {
+      "title": "Gemini 4 Argon、早くも「サポート終了」　12月15日以降「Carbon」にリダイレクト",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003682/",
+      "published": "2026-12-03 13:01:53+09:00",
+      "summary": "Googleは10月にリリースしたAIモデル「Gemini 4 Argon」のサポートを終了すると発表した。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 4
+    },
+    {
+      "title": "ChatGPTでSalesforceの業務フローを実行　権限や承認はどうなる？",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/04/2000003693/",
+      "published": "2026-12-04 07:00:00+09:00",
+      "summary": "OpenAIはSalesforceとの提携拡大を発表した。音声による顧客情報の確認やAIエージェントへの実務の委任が可能になり、商談準備や見積もり作成を効率化できる。セキュリティと権限管理は既存のSalesforce環境を引き継ぐ。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "OpenAI、常時稼働エージェント「dots」をPlusプランに提供拡大",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/",
+      "published": "2026-12-03 17:44:05+09:00",
+      "summary": "OpenAIは常時稼働エージェント機能「dots」を「Plus」「Pro」「Business」「Enterprise」プランユーザーが利用可能になったと発表した。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "OpenAI、SpaceX傘下の「Grok Build」（旧Cursor）へのモデル提供継続　終了方針から一転、「Astra」も提供へ",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+      "published": "2026-12-03 13:06:27+09:00",
+      "summary": "OpenAIは、SpaceX傘下のAIコーディングツール「Grok Build」（旧Cursor）へのモデル提供を継続する新契約を締結したと発表した。8月に示した提供終了方針を撤回し、最上位モデル「Astra」を含む「GPT-6」ファミリーも提供する。新契約では、モデルや出力の利用に関する保護策を強化した。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "「AIで時短だ」→「新ツール検証でかえって負担増」も……生成AI活用で浮く“時間”の行方、ブカレスト大など調査",
+      "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/",
+      "published": "2026-12-03 12:00:00+09:00",
+      "summary": "ルーマニアのブカレスト大学などに所属する研究者らが6月に発表した論文「Delegated Time Work: How Professionals Use Generative AI to Reshape Temporal Experience」は、生成AIを普段の仕事に使っている人たちの時間の使い方がどう変わり、浮いた時間が結局どうなっているのかを調べた研究報告だ。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    }
+  ],
+  "fallback": true
+}
