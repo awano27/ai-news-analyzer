@@ -1,0 +1,71 @@
+{
+  "article": {
+    "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+    "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+    "published": "2026-12-06 07:42:25+09:00",
+    "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+    "source": "ITmedia AI+",
+    "language": "ja",
+    "preliminary_score": 4
+  },
+  "analysis": {
+    "selected_index": 1,
+    "title_ja": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+    "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+    "surprise_reasons": [
+      "（自動分析失敗のため、キーワードスコアで選択）"
+    ],
+    "engineer_impact": "N/A",
+    "business_impact": "N/A",
+    "surprise_score": 4,
+    "other_candidates_comparison": "N/A"
+  },
+  "all_candidates": [
+    {
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "published": "2026-12-06 07:42:25+09:00",
+      "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 4
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "published": "2026-12-06 05:22:40+09:00",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 0
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "published": "2026-12-06 03:51:03+09:00",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 0
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "published": "2026-12-06 01:45:11+09:00",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 0
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published": "2026-12-05 18:00:00+09:00",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "source": "OpenAI Blog",
+      "language": "en",
+      "preliminary_score": 0
+    }
+  ],
+  "fallback": true
+}
