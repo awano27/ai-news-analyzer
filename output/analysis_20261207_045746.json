@@ -1,0 +1,71 @@
+{
+  "article": {
+    "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+    "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+    "published": "2026-12-07 12:00:00+09:00",
+    "summary": "韓国銀行に所属する研究者らが2月に発表した論文「Generative AI and the Reallocation of Time: Productivity, Leisure, and Fulfilling Work」は、生成AIによる業務時間の短縮が、なぜ実際の生産性向上に結びつかないのかを韓国の労働者調査から分析した研究報告だ。",
+    "source": "ITmedia AI+",
+    "language": "ja",
+    "preliminary_score": 2
+  },
+  "analysis": {
+    "selected_index": 1,
+    "title_ja": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+    "summary": "韓国銀行に所属する研究者らが2月に発表した論文「Generative AI and the Reallocation of Time: Productivity, Leisure, and Fulfilling Work」は、生成AIによる業務時間の短縮が、なぜ実際の生産性向上に結びつかないのかを韓国の労働者調査から分析した研究報告だ。",
+    "surprise_reasons": [
+      "（自動分析失敗のため、キーワードスコアで選択）"
+    ],
+    "engineer_impact": "N/A",
+    "business_impact": "N/A",
+    "surprise_score": 2,
+    "other_candidates_comparison": "N/A"
+  },
+  "all_candidates": [
+    {
+      "title": "AIで時短しても成果が増えない？──韓国1.6万人調査が示したAI効率化の“不都合な真実”",
+      "link": "https://www.itmedia.co.jp/news/article/2612/07/2000003717/",
+      "published": "2026-12-07 12:00:00+09:00",
+      "summary": "韓国銀行に所属する研究者らが2月に発表した論文「Generative AI and the Reallocation of Time: Productivity, Leisure, and Fulfilling Work」は、生成AIによる業務時間の短縮が、なぜ実際の生産性向上に結びつかないのかを韓国の労働者調査から分析した研究報告だ。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "AIエージェントの成果を分けるのは「モデル性能」ではない　IDCがAWSの発表を分析",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news083.html",
+      "published": "2026-12-07 07:00:00+09:00",
+      "summary": "AWSが「AWS re:Invent」で行った63件の発表を分析したIDCのアナリストは、AIエージェントに欠けているのは能力ではないと指摘する。新しい半導体やAIモデルの発表が並ぶ中で、アナリストが繰り返し注目したものとは何か。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "Claude Code「今後確認しない」の意外なワナ　公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+      "published": "2026-12-07 05:00:00+09:00",
+      "summary": "AIコーディングエージェントの設定ファイル、作業履歴、プロンプトに残っていた認証情報が、この1カ月で相次いで漏えいした。エージェントに渡した認証情報はどこに保存されるのか、なぜ外部から見つかるのか、そして今できる対策を整理する。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
+      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+      "published": "2026-12-06 15:38:32+09:00",
+      "summary": "英秘密情報部（MI6）のメトレウェリ長官は、カタールのドーハ・フォーラムで演説し、AIの「再帰的自己改善」（RSI）が目前に迫り、広範なサイバー混乱が起きる恐れがあると警告した。世界のAI開発企業に対し、オープンウェイトを含む公開前の第三者評価や防御側への優先提供、人間の監督維持の3点を求めた。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "published": "2026-12-07 06:42:49+09:00",
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 0
+    }
+  ],
+  "fallback": true
+}
