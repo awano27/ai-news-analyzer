@@ -1,0 +1,71 @@
+{
+  "article": {
+    "title": "「AIの自己監視、制限を一切信じない」　“形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+    "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
+    "published": "2026-12-08 08:00:00+09:00",
+    "summary": "CNCFは、セキュアなAIエージェント基盤を構築するオープンソースプロジェクト「OpenShell」の詳細を公開した。エージェントを分離されたサンドボックスで実行し、認証情報を隠匿しつつ形式手法で権限変更を検証する仕組みを解説している。",
+    "source": "ITmedia AI+",
+    "language": "ja",
+    "preliminary_score": 4
+  },
+  "analysis": {
+    "selected_index": 1,
+    "title_ja": "「AIの自己監視、制限を一切信じない」　“形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+    "summary": "CNCFは、セキュアなAIエージェント基盤を構築するオープンソースプロジェクト「OpenShell」の詳細を公開した。エージェントを分離されたサンドボックスで実行し、認証情報を隠匿しつつ形式手法で権限変更を検証する仕組みを解説している。",
+    "surprise_reasons": [
+      "（自動分析失敗のため、キーワードスコアで選択）"
+    ],
+    "engineer_impact": "N/A",
+    "business_impact": "N/A",
+    "surprise_score": 4,
+    "other_candidates_comparison": "N/A"
+  },
+  "all_candidates": [
+    {
+      "title": "「AIの自己監視、制限を一切信じない」　“形式手法”で変更を検証するOSS「OpenShell」の仕組み",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news027.html",
+      "published": "2026-12-08 08:00:00+09:00",
+      "summary": "CNCFは、セキュアなAIエージェント基盤を構築するオープンソースプロジェクト「OpenShell」の詳細を公開した。エージェントを分離されたサンドボックスで実行し、認証情報を隠匿しつつ形式手法で権限変更を検証する仕組みを解説している。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 4
+    },
+    {
+      "title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現　「ChatGPTforce」発表",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003811/",
+      "published": "2026-12-08 10:42:11+09:00",
+      "summary": "米Salesforceと米OpenAIは提携を強化し、両社のプロダクトを統合した「ChatGPTforce」を発表しました。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "OpenAI、Microsoft、NVIDIA、NotionがAIエージェントの相互運用性向上で協力　スキルや指示を持ち運べるように",
+      "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
+      "published": "2026-12-08 09:30:40+09:00",
+      "summary": "OpenAI、Microsoft、NVIDIA、Notion Labsの4社は、AIエージェント間の相互運用性を高めるイニシアチブ「Interoperable Context」を立ち上げたと発表した。MCPやAGENTS.mdなどの標準への対応を広げ、複数のAIツール間でナレッジベースやスキル、指示などを共有できる環境を目指す。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "MUFGは「全従業員がAIを使いこなす企業」へどう変わる？　裏側で進むIT基盤刷新",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
+      "published": "2026-12-08 09:00:00+09:00",
+      "summary": "AWSは、MUFGが「AIネイティブ企業」への変革に向けて同社との連携を強化したと発表した。Amazon Bedrockを用いたAIエージェントによる業務の90％削減や、世界約2300拠点を横断するクラウド基盤のガバナンス強化などを進める。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "published": "2026-12-08 08:21:34+09:00",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 0
+    }
+  ],
+  "fallback": true
+}
