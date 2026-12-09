@@ -1,0 +1,71 @@
+{
+  "article": {
+    "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+    "published": "2026-12-09 03:00:00+09:00",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "source": "TechCrunch AI",
+    "language": "en",
+    "preliminary_score": 2
+  },
+  "analysis": {
+    "selected_index": 1,
+    "title_ja": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+    "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+    "surprise_reasons": [
+      "（自動分析失敗のため、キーワードスコアで選択）"
+    ],
+    "engineer_impact": "N/A",
+    "business_impact": "N/A",
+    "surprise_score": 2,
+    "other_candidates_comparison": "N/A"
+  },
+  "all_candidates": [
+    {
+      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "published": "2026-12-09 03:00:00+09:00",
+      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 2
+    },
+    {
+      "title": "Nori launches an AI agent to help families manage their everyday lives",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "published": "2026-12-09 01:00:00+09:00",
+      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 2
+    },
+    {
+      "title": "Google、画像生成AI「Nano Banana 3」発表　無料ユーザーも利用可能",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003851/",
+      "published": "2026-12-09 14:33:05+09:00",
+      "summary": "Googleは、画像生成・編集AIモデルの最新版「Nano Banana 3」を発表し、GeminiアプリやGoogle検索などでグローバル提供を開始した。画像内の要素を個別に編集できるほか、レイヤー分割や透過背景の生成にも対応。Geminiアプリでは無料プランを含む18歳以上の全ユーザーが利用できる。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "すぐに使える「生成AI社内規定」ひな型を無料公開　AIエージェントを管理できるExcel台帳も",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news031.html",
+      "published": "2026-12-09 13:00:00+09:00",
+      "summary": "Uravationが、生成AIの社内利用ルールを整備するための資料を無料公開した。規定テンプレートや利用申請書に加えて、AIエージェントの接続状況を管理する台帳などを収録する。その内容とは。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "ITエンジニア雇用、2031年に最大76%減の試算　鍵は「AIのコードレビュー能力」　655社を米ハーバード大が分析",
+      "link": "https://www.itmedia.co.jp/news/article/2612/09/2000003718/",
+      "published": "2026-12-09 12:00:00+09:00",
+      "summary": "米ハーバード大学に所属する研究者らが発表した論文「Artificial Intelligence in the Firm: Bottlenecks in Software Production」は、生成AIの導入がソフトウェア開発の生産性や最終成果物、雇用に与える影響を検証した研究報告だ。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    }
+  ],
+  "fallback": true
+}
