@@ -1,0 +1,71 @@
+{
+  "article": {
+    "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+    "published": "2026-12-15 13:43:58+09:00",
+    "summary": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。",
+    "source": "ITmedia AI+",
+    "language": "ja",
+    "preliminary_score": 6
+  },
+  "analysis": {
+    "selected_index": 1,
+    "title_ja": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+    "summary": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。",
+    "surprise_reasons": [
+      "（自動分析失敗のため、キーワードスコアで選択）"
+    ],
+    "engineer_impact": "N/A",
+    "business_impact": "N/A",
+    "surprise_score": 6,
+    "other_candidates_comparison": "N/A"
+  },
+  "all_candidates": [
+    {
+      "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+      "published": "2026-12-15 13:43:58+09:00",
+      "summary": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 6
+    },
+    {
+      "title": "OpenAI、声でMacを自在に操作できる「Skydive」発表　従来のAI操作より最大26倍高速に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "published": "2026-12-15 06:49:14+09:00",
+      "summary": "OpenAIは、音声やテキストでMacをリアルタイム操作できる新機能「Skydive」を発表した。画面のライブ映像と音声を「GPT-6.1 Terra」に直接入力することで、従来のスクリーンショット方式より最大26倍高速に応答する。同日からProやBusiness Premium向けに段階的に提供し、Windows版も近く公開予定だ。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 4
+    },
+    {
+      "title": "「DeepSeek-V4.1-Flash」新バージョン登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+      "published": "2026-12-15 17:04:30+09:00",
+      "summary": "DeepSeekは、AIモデル「DeepSeek-V4.1-Flash」の新バージョン「DeepSeek-V4.1-Flash-1214」のウェイトを商用利用可能な「MITライセンス」で公開した。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "NEC「全員AIの部署」を外販へ、相談は「非常にたくさん」――AI社員200体で業務はどう変わる？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+      "published": "2026-12-15 17:00:00+09:00",
+      "summary": "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した。AI社員の“働きぶり”を監督する仕組みも開発。こうした社内事例で培った技術や知見をパッケージ化し、外販を目指す。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "蓄積された2D図面をAIで3Dモデル化",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
+      "published": "2026-12-15 13:00:00+09:00",
+      "summary": "丸紅情報システムズは、AI自動3Dデータ変換サービス「theia」のサブスクリプション販売を開始すると発表した。AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に活用できる3Dモデルを生成する。STEP形式に加え、各種パラメトリック3D CADのネイティブファイル形式でのデータ取得にも対応する。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    }
+  ],
+  "fallback": true
+}
