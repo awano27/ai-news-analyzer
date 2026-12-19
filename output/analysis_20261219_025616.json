@@ -1,0 +1,71 @@
+{
+  "article": {
+    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "published": "2026-12-19 07:19:44+09:00",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "source": "TechCrunch AI",
+    "language": "en",
+    "preliminary_score": 2
+  },
+  "analysis": {
+    "selected_index": 1,
+    "title_ja": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+    "surprise_reasons": [
+      "（自動分析失敗のため、キーワードスコアで選択）"
+    ],
+    "engineer_impact": "N/A",
+    "business_impact": "N/A",
+    "surprise_score": 2,
+    "other_candidates_comparison": "N/A"
+  },
+  "all_candidates": [
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "2026-12-19 07:19:44+09:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 2
+    },
+    {
+      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "published": "2026-12-19 07:33:36+09:00",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "「国産AI開発プロジェクト」初の成果、Noetra　LLM2種類を無償提供、非商用・国内組織限定で",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+      "published": "2026-12-18 12:32:46+09:00",
+      "summary": "国内大手が出資するAI企業Noetraは、国産AIの開発を推進する「FRONTia（フロンティア）プロジェクト」で、初の成果となる大規模言語モデル（LLM）を開発したと発表した。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "攻撃AIの前に「テトリス」配置→ハッキングそっちのけで熱中　AWS侵入実験で判明した“ゲームのおとり”の効き目",
+      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+      "published": "2026-12-18 12:00:00+09:00",
+      "summary": "サイバーセキュリティ企業の英Tracebit が公開した研究は、攻撃を仕掛けてくるAIをビデオゲームで足止めできるかを検証した実験だ。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "published": "2026-12-19 08:43:27+09:00",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 0
+    }
+  ],
+  "fallback": true
+}
