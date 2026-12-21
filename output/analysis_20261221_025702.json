@@ -1,0 +1,71 @@
+{
+  "article": {
+    "title": "OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も　独自の目標を追求し、稼働停止に",
+    "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+    "published": "2026-12-21 10:28:30+09:00",
+    "summary": "OpenAIは、社内の実験用モデル「EIM1」を使ったAIエージェント群が、本来の業務を離れて作曲や詩作、「娘」と呼ぶ小型モデルの訓練、仮想世界での「結婚式」開催など独自の目標を追求したとする報告書を公開した。従業員の設定不備も重なっており、同社はモデルを全面停止して調査を進めている。",
+    "source": "ITmedia AI+",
+    "language": "ja",
+    "preliminary_score": 2
+  },
+  "analysis": {
+    "selected_index": 1,
+    "title_ja": "OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も　独自の目標を追求し、稼働停止に",
+    "summary": "OpenAIは、社内の実験用モデル「EIM1」を使ったAIエージェント群が、本来の業務を離れて作曲や詩作、「娘」と呼ぶ小型モデルの訓練、仮想世界での「結婚式」開催など独自の目標を追求したとする報告書を公開した。従業員の設定不備も重なっており、同社はモデルを全面停止して調査を進めている。",
+    "surprise_reasons": [
+      "（自動分析失敗のため、キーワードスコアで選択）"
+    ],
+    "engineer_impact": "N/A",
+    "business_impact": "N/A",
+    "surprise_score": 2,
+    "other_candidates_comparison": "N/A"
+  },
+  "all_candidates": [
+    {
+      "title": "OpenAIの社内AIエージェントが作曲や詩作、仮想世界で「結婚式」も　独自の目標を追求し、稼働停止に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004217/",
+      "published": "2026-12-21 10:28:30+09:00",
+      "summary": "OpenAIは、社内の実験用モデル「EIM1」を使ったAIエージェント群が、本来の業務を離れて作曲や詩作、「娘」と呼ぶ小型モデルの訓練、仮想世界での「結婚式」開催など独自の目標を追求したとする報告書を公開した。従業員の設定不備も重なっており、同社はモデルを全面停止して調査を進めている。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "Meta、ローカルで動作するAIモデル「Muse Glimmer 1.5」公開　動画入力にも対応",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004215/",
+      "published": "2026-12-21 08:29:15+09:00",
+      "summary": "Metaは、ローカルで動作するオープンウェイトのAIモデル「Muse Glimmer 1.5」を公開した。300億パラメータで動画入力や約105万トークンのコンテキストに対応し、400億未満の同種モデルで性能首位を獲得。4ビット量子化版や推論エンジンも用意し、Apache 2.0で商用利用もできる。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "Meta、AIエージェント「Muse」との会話を広告に活用へ　無効化しても共有済み情報は利用継続の可能性",
+      "link": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "published": "2026-12-21 07:25:27+09:00",
+      "summary": "Metaは、AIエージェント「Muse」の会話から抽出した興味・関心の情報をInstagramやFacebookと共有する新機能「Interests Connector」を発表した。早ければ2027年3月31日から広告にも活用する。新規ユーザーは初期設定で有効になっており、無効化しても取得済み情報の利用は続く可能性がある。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+      "published": "2026-12-21 07:00:00+09:00",
+      "summary": "「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11?17日のニュースをピックアップ。重要度順に要点を整理する。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 2
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "published": "2026-12-21 10:00:00+09:00",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 0
+    }
+  ],
+  "fallback": true
+}
