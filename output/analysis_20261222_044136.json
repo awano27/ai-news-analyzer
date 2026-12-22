@@ -1,0 +1,71 @@
+{
+  "article": {
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "published": "2026-12-22 02:00:00+09:00",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "source": "TechCrunch AI",
+    "language": "en",
+    "preliminary_score": 4
+  },
+  "analysis": {
+    "selected_index": 1,
+    "title_ja": "Earendil releases Pi Roam, an open source agentic operating system",
+    "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+    "surprise_reasons": [
+      "（自動分析失敗のため、キーワードスコアで選択）"
+    ],
+    "engineer_impact": "N/A",
+    "business_impact": "N/A",
+    "surprise_score": 4,
+    "other_candidates_comparison": "N/A"
+  },
+  "all_candidates": [
+    {
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "published": "2026-12-22 02:00:00+09:00",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 4
+    },
+    {
+      "title": "OpenAI、最先端AIモデルを企業や研究機関に先行提供する「Voyager」始動　第1弾は「GPT-Ada」",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+      "published": "2026-12-22 08:50:14+09:00",
+      "summary": "OpenAIは、一般公開前の最先端AIモデルを企業や研究機関に先行提供し共同開発する新プログラム「OpenAI Voyager」を発表した。第1弾として、同社内で既に活用している新モデル「GPT-Ada」を提供し、GitHub Copilotでも一部法人向けに非公開プレビューを開始。AMDやShopify、マツダなどの活用事例も紹介した。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 4
+    },
+    {
+      "title": "OpenAI、新AIモデル「GPT-Ada」発表　半導体設計から宇宙物理学、3Dゲーム開発まで",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
+      "published": "2026-12-22 08:48:55+09:00",
+      "summary": "OpenAIは、「OpenAI Voyager」第1弾の新AIモデル「GPT-Ada」を発表した。半導体設計やソフト開発、ロボット制御、3Dゲーム制作、物理学研究などで高い性能を示し、複数分野で「GPT-6.3 Astra」を上回る。現時点では一般公開せず、審査を通過した企業や研究機関に限定提供する。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 4
+    },
+    {
+      "title": "Anthropic、「Claude Opus 5.6」と「Sonnet 5.6」を公開　価格は据え置き、年末年始は利用枠が2倍に",
+      "link": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+      "published": "2026-12-22 07:16:42+09:00",
+      "summary": "Anthropicは、「Claude Opus 5.6」と「Sonnet 5.6」を公開した。API価格は据え置きつつ性能を高め、無料プランでもSonnet 5.6を使える。「Claude 3D Builds」β版や改定版「Constitution」も発表し、年末年始は有料プランの利用枠を実質2倍にする。",
+      "source": "ITmedia AI+",
+      "language": "ja",
+      "preliminary_score": 4
+    },
+    {
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "published": "2026-12-22 04:30:00+09:00",
+      "summary": "Pricing will remain the same for both models.",
+      "source": "TechCrunch AI",
+      "language": "en",
+      "preliminary_score": 2
+    }
+  ],
+  "fallback": true
+}
